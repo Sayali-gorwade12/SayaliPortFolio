@@ -1,0 +1,46 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1262 >>
+stream
+BT /F1 18 Tf 50 750 Td (Sayali Gorwade) Tj ET
+BT /F1 12 Tf 50 730 Td (Aspiring Full Stack Developer | MCA Student) Tj ET
+BT /F1 10 Tf 50 710 Td (Email: sayali.gorwade@example.com | GitHub: github.com/sayali-gorwade | LinkedIn: linkedin.com/in/sayali-gorwade) Tj ET
+BT /F1 13 Tf 50 675 Td (EDUCATION) Tj ET
+BT /F1 10 Tf 50 657 Td (* Master of Computer Applications \(MCA\) - Currently Pursuing) Tj ET
+BT /F1 10 Tf 50 642 Td (* Bachelor of Commerce in Information Technology \(B.Com IT\) - Completed) Tj ET
+BT /F1 13 Tf 50 607 Td (TECHNICAL SKILLS) Tj ET
+BT /F1 10 Tf 50 589 Td (Frontend: HTML5, CSS3, JavaScript, React.js) Tj ET
+BT /F1 10 Tf 50 574 Td (Backend & Database: Java, Python, SQL) Tj ET
+BT /F1 13 Tf 50 539 Td (PROJECTS) Tj ET
+BT /F1 11 Tf 50 521 Td (1. AcuTrack - Acupressure Decision Support System) Tj ET
+BT /F1 10 Tf 50 506 Td (   Symptom-to-acupressure point guidance, session tracking, and structured safety checks.) Tj ET
+BT /F1 11 Tf 50 482 Td (2. DevTrack AI - AI-based Project Management Dashboard) Tj ET
+BT /F1 10 Tf 50 467 Td (   Sprint workflow board, task prioritization, and AI-assisted velocity insights.) Tj ET
+BT /F1 9 Tf 50 420 Td (Note: Placeholder resume generated for portfolio demonstration. Replace with final resume PDF.) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001555 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1625
+%%EOF
